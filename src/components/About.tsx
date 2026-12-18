@@ -18,7 +18,7 @@ export function About() {
               <Photo asset={about.portrait} sizes="(min-width: 1024px) 38vw, 88vw" />
             </Reveal>
             <p className="mt-3 flex w-[88%] justify-between text-xs text-taupe lg:w-full">
-              <span className="folio">Fig. 03</span>
+              <span className="folio">Fig. 04</span>
               <span>{brand.professionalName}</span>
             </p>
           </div>

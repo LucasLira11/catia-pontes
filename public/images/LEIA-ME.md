@@ -21,3 +21,10 @@ Sugestões de arquivos (nomes livres):
 
 Use apenas fotos de trabalhos reais, com autorização das clientes.
 JPG de até ~2500px no maior lado é suficiente: o Next.js gera versões otimizadas (AVIF/WebP) automaticamente.
+
+## Situação atual
+
+- `trabalhos/*.jpg`: **trabalhos reais**, recortados das colagens do Instagram sem a faixa da marca d'água (sem retoque).
+- `catia-pontes.jpg`: retrato real da profissional.
+- `hero-retrato.jpg` e `sobrancelha-macro.jpg`: **imagens ilustrativas geradas por IA**, usadas só como clima editorial (hero e abertura da seção de sobrancelhas), nunca como resultado. Substitua por fotos reais quando houver.
+- Ainda faltam: limpeza de pele, micropigmentação, espaço de atendimento, atendimento a domicílio e certificados.

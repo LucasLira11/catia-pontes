@@ -48,7 +48,7 @@ export const site: SiteConfig = {
      */
     whatsapp: "",
     /** Usuário do Instagram SEM @. Ex.: "catiapontes.design". PREENCHER. */
-    instagram: "",
+    instagram: "catiapontesdesignersobrancelha",
     /**
      * Cidade/região geral exibida publicamente (ex.: "Niterói — RJ").
      * Por segurança, não é necessário publicar o endereço completo:
@@ -82,15 +82,18 @@ export const site: SiteConfig = {
     // A headline é dividida em linhas; o trecho entre *asteriscos* fica em itálico.
     headline: ["Cada olhar", "tem o seu", "próprio *desenho*."],
     intro:
-      "Sobrancelhas desenhadas a partir dos traços do seu rosto — com tempo, atenção e atendimento individual, no meu espaço ou na sua casa.",
+      "Design de sobrancelhas feminino e masculino, desenhado a partir dos traços de cada rosto — com tempo, atenção e atendimento individual, no meu espaço ou na sua casa.",
+    // Imagem ILUSTRATIVA (gerada por IA) — usada como clima editorial, nunca como resultado.
+    // Substitua por uma fotografia real quando houver.
     image: {
-      src: null,
-      alt: "Retrato editorial com foco nas sobrancelhas",
+      src: "/images/hero-retrato.jpg",
+      alt: "Retrato editorial em close, com foco no olhar e nas sobrancelhas",
       placeholder: "Retrato em close — olhar e sobrancelhas",
     },
+    // Trabalho real.
     detailImage: {
-      src: null,
-      alt: "Detalhe do desenho de uma sobrancelha",
+      src: "/images/trabalhos/g-1.jpg",
+      alt: "Sobrancelha após o design, em detalhe",
       placeholder: "Macro",
     },
   },
@@ -98,8 +101,10 @@ export const site: SiteConfig = {
   // ── DESIGN DE SOBRANCELHAS (serviço principal) ─────────────────────────────
   brows: {
     title: ["Sobrancelhas", "que pertencem", "ao *rosto*."],
+    /** Público atendido — exibido junto ao título da seção. */
+    audience: "Feminino e masculino",
     lead:
-      "O design de sobrancelhas é a minha especialidade e o centro do meu trabalho. Não existe um formato ideal que sirva para todas: existe o desenho que conversa com o seu rosto, com a sua expressão e com o jeito como você se vê.",
+      "O design de sobrancelhas é a minha especialidade e o centro do meu trabalho. Não existe um formato ideal que sirva para todos os rostos: existe o desenho que conversa com o seu rosto, com a sua expressão e com o jeito como você se vê.",
     body:
       "Por isso cada atendimento começa olhando com calma — e conversando. O desenho é construído para você, respeitando o que é seu.",
     /** O que é considerado antes do desenho. Edite livremente. */
@@ -122,15 +127,17 @@ export const site: SiteConfig = {
       },
     ],
     images: {
+      // Imagem ILUSTRATIVA (gerada por IA) — a legenda não a apresenta como resultado.
       portrait: {
-        src: null,
-        alt: "Cliente após o design de sobrancelhas",
-        placeholder: "Resultado real — retrato vertical",
+        src: "/images/sobrancelha-macro.jpg",
+        alt: "Sobrancelha em close, com os fios em evidência",
+        placeholder: "Retrato vertical",
       },
+      // Trabalho real: marcação do desenho antes do design.
       detail: {
-        src: null,
-        alt: "Detalhe do processo de design de sobrancelhas",
-        placeholder: "Processo — mãos e detalhe do desenho",
+        src: "/images/trabalhos/a-antes.jpg",
+        alt: "Marcação do desenho da sobrancelha antes do design",
+        placeholder: "Processo — marcação do desenho",
       },
     },
   },
@@ -146,40 +153,61 @@ export const site: SiteConfig = {
     {
       kind: "antes-depois",
       category: "Antes e depois",
-      caption: "Design de sobrancelhas",
-      before: { src: null, alt: "Antes do design de sobrancelhas", placeholder: "Antes" },
-      after: { src: null, alt: "Depois do design de sobrancelhas", placeholder: "Depois" },
-    },
-    {
-      kind: "foto",
-      category: "Detalhe",
-      caption: "Acabamento natural",
-      image: { src: null, alt: "Detalhe de sobrancelha", placeholder: "Detalhe dos fios" },
+      caption: "Design feminino",
+      before: { src: "/images/trabalhos/a-antes.jpg", alt: "Antes do design de sobrancelhas feminino", placeholder: "Antes" },
+      after: { src: "/images/trabalhos/a-depois.jpg", alt: "Depois do design de sobrancelhas feminino", placeholder: "Depois" },
     },
     {
       kind: "foto",
       category: "Resultado",
-      caption: "Resultado",
-      image: { src: null, alt: "Resultado de design de sobrancelhas", placeholder: "Resultado — retrato" },
+      caption: "Design feminino",
+      image: { src: "/images/trabalhos/g-2.jpg", alt: "Resultado de design de sobrancelhas feminino, vista frontal", placeholder: "Design feminino" },
     },
     {
       kind: "antes-depois",
       category: "Antes e depois",
-      caption: "Design de sobrancelhas",
-      before: { src: null, alt: "Antes do design de sobrancelhas", placeholder: "Antes" },
-      after: { src: null, alt: "Depois do design de sobrancelhas", placeholder: "Depois" },
+      caption: "Design masculino",
+      before: { src: "/images/trabalhos/b-antes.jpg", alt: "Antes do design de sobrancelhas masculino", placeholder: "Antes" },
+      after: { src: "/images/trabalhos/b-depois.jpg", alt: "Depois do design de sobrancelhas masculino", placeholder: "Depois" },
     },
     {
       kind: "foto",
-      category: "Processo",
-      caption: "Durante o atendimento",
-      image: { src: null, alt: "Atendimento em andamento", placeholder: "Processo — atendimento" },
+      category: "Resultado",
+      caption: "Design masculino",
+      image: { src: "/images/trabalhos/f-depois.jpg", alt: "Resultado de design de sobrancelhas masculino, vista frontal", placeholder: "Design masculino" },
+    },
+    {
+      kind: "antes-depois",
+      category: "Antes e depois",
+      caption: "Design feminino",
+      before: { src: "/images/trabalhos/d-antes.jpg", alt: "Antes do design de sobrancelhas feminino", placeholder: "Antes" },
+      after: { src: "/images/trabalhos/d-depois.jpg", alt: "Depois do design de sobrancelhas feminino", placeholder: "Depois" },
     },
     {
       kind: "foto",
       category: "Detalhe",
-      caption: "Desenho",
-      image: { src: null, alt: "Detalhe do desenho da sobrancelha", placeholder: "Detalhe — desenho" },
+      caption: "Acabamento",
+      image: { src: "/images/trabalhos/g-3.jpg", alt: "Detalhe de sobrancelha após o design", placeholder: "Acabamento" },
+    },
+    {
+      kind: "antes-depois",
+      category: "Antes e depois",
+      caption: "Design masculino",
+      before: { src: "/images/trabalhos/c-antes.jpg", alt: "Antes do design de sobrancelhas masculino", placeholder: "Antes" },
+      after: { src: "/images/trabalhos/c-depois.jpg", alt: "Depois do design de sobrancelhas masculino", placeholder: "Depois" },
+    },
+    {
+      kind: "foto",
+      category: "Detalhe",
+      caption: "Design masculino",
+      image: { src: "/images/trabalhos/f-detalhe.jpg", alt: "Detalhe de sobrancelha masculina após o design", placeholder: "Design masculino" },
+    },
+    {
+      kind: "antes-depois",
+      category: "Antes e depois",
+      caption: "Design feminino",
+      before: { src: "/images/trabalhos/e-antes.jpg", alt: "Antes do design de sobrancelhas feminino", placeholder: "Antes" },
+      after: { src: "/images/trabalhos/e-depois.jpg", alt: "Depois do design de sobrancelhas feminino", placeholder: "Depois" },
     },
   ],
 
@@ -206,7 +234,7 @@ export const site: SiteConfig = {
       id: "micropigmentacao",
       name: "Micropigmentação",
       description:
-        "Um procedimento que pede conversa antes de qualquer decisão. Cada caso é avaliado individualmente, e tiramos juntas todas as dúvidas antes do agendamento.",
+        "Um procedimento que pede conversa antes de qualquer decisão. Cada caso é avaliado individualmente, e todas as dúvidas são esclarecidas antes do agendamento.",
       details: [],
       messageKey: "micropigmentacao",
       image: {
@@ -221,7 +249,7 @@ export const site: SiteConfig = {
   experience: {
     title: ["Seu momento de cuidado,", "do seu *jeito*."],
     intro:
-      "Trabalho de forma independente e atendo uma cliente por vez. Você escolhe onde se sente mais à vontade.",
+      "Trabalho de forma independente e atendo uma pessoa por vez. Você escolhe onde se sente mais à vontade.",
     modes: [
       {
         id: "meu-espaco",
@@ -253,8 +281,8 @@ export const site: SiteConfig = {
   // ── SOBRE A PROFISSIONAL ───────────────────────────────────────────────
   about: {
     portrait: {
-      src: null,
-      alt: "Retrato da profissional",
+      src: "/images/catia-pontes.jpg",
+      alt: "Retrato de Cátia Pontes",
       placeholder: "Retrato profissional",
     },
     /** Apresentação pessoal, em primeira pessoa. Cada item é um parágrafo. PREENCHER. */

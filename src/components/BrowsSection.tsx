@@ -4,7 +4,7 @@ import { whatsappLink } from "@/lib/whatsapp";
 import { Photo } from "./Photo";
 import { Reveal } from "./Reveal";
 import { Cta } from "./Cta";
-import { BeforeAfter } from "./BeforeAfter";
+import { Diptych } from "./Diptych";
 import { BrowMark } from "./BrowMark";
 
 const roman = ["i.", "ii.", "iii.", "iv.", "v.", "vi."];
@@ -12,7 +12,9 @@ const roman = ["i.", "ii.", "iii.", "iv.", "v.", "vi."];
 /** Seção principal — design de sobrancelhas, a especialidade. */
 export function BrowsSection() {
   const { brows, gallery } = site;
-  const featured = gallery.find((g) => g.kind === "antes-depois");
+  // Destaque: o primeiro antes e depois de design masculino (ou, na falta dele, o primeiro da galeria)
+  const pairs = gallery.filter((g) => g.kind === "antes-depois");
+  const featured = pairs.find((g) => /masculino/i.test(g.caption)) ?? pairs[0];
 
   return (
     <section
@@ -36,6 +38,8 @@ export function BrowsSection() {
               <span className="folio text-sm normal-case tracking-normal text-sand">01</span>
               <span className="h-px w-10 bg-sand/40" aria-hidden="true" />
               A especialidade
+              <span className="hidden h-px w-6 bg-sand/40 min-[380px]:block" aria-hidden="true" />
+              <span className="hidden text-sand min-[380px]:inline">{brows.audience}</span>
             </p>
           </Reveal>
 
@@ -59,7 +63,7 @@ export function BrowsSection() {
             </Reveal>
             <p className="mt-3 flex justify-between px-5 text-xs text-sand/60 sm:px-8 lg:px-0">
               <span className="folio">Fig. 02</span>
-              <span>Design de sobrancelhas — resultado</span>
+              <span>O desenho, fio a fio</span>
             </p>
           </div>
 
@@ -74,10 +78,16 @@ export function BrowsSection() {
             </Reveal>
 
             {/* Recorte de detalhe */}
-            <Reveal delay={200} className="mt-12 hidden lg:block">
-              <div className="group relative ml-auto aspect-[4/3] w-[78%]">
-                <Photo asset={brows.images.detail} sizes="30vw" tone="dark" hoverZoom />
-              </div>
+            <Reveal delay={200} className="mt-12">
+              <figure className="ml-auto w-[86%] lg:w-[78%]">
+                <div className="group relative aspect-[4/3] overflow-hidden">
+                  <Photo asset={brows.images.detail} sizes="(min-width: 1024px) 30vw, 80vw" tone="dark" hoverZoom />
+                </div>
+                <figcaption className="mt-3 flex justify-between text-xs text-sand/60">
+                  <span className="folio">Fig. 03</span>
+                  <span>Marcação do desenho, antes do design</span>
+                </figcaption>
+              </figure>
             </Reveal>
           </div>
         </div>
@@ -117,13 +127,8 @@ export function BrowsSection() {
           {featured && featured.kind === "antes-depois" && (
             <Reveal className="lg:col-span-5 lg:col-start-2">
               <p className="eyebrow mb-4 text-sand/60">Resultados reais</p>
-              <BeforeAfter
-                before={featured.before}
-                after={featured.after}
-                sizes="(min-width: 1024px) 38vw, 90vw"
-                tone="dark"
-                className="aspect-[4/5]"
-              />
+              <Diptych before={featured.before} after={featured.after} sizes="(min-width: 1024px) 38vw, 90vw" />
+              <p className="mt-3 text-xs text-sand/60">{featured.caption} — trabalho real</p>
             </Reveal>
           )}
 
@@ -132,7 +137,7 @@ export function BrowsSection() {
               Vamos desenhar <em>as suas?</em>
             </p>
             <p className="prose-body mt-5 max-w-[38ch] text-sand/75">
-              Agende pelo WhatsApp. Conversamos antes sobre o que você deseja e escolhemos juntas o melhor horário.
+              Agende pelo WhatsApp. Conversamos antes sobre o que você deseja e escolhemos o melhor horário.
             </p>
             <div className="mt-8 flex flex-col gap-5 sm:flex-row sm:items-center sm:gap-8">
               <Cta href={whatsappLink("sobrancelhas")} variant="light" icon="whatsapp" className="w-full sm:w-auto">

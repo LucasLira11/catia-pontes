@@ -74,6 +74,7 @@ export type SiteConfig = {
   };
   brows: {
     title: string[];
+    audience: string;
     lead: string;
     body: string;
     considerations: { title: string; text: string }[];

@@ -4,42 +4,29 @@ import { useEffect, useRef, useState } from "react";
 import { site } from "@/config/site";
 import type { GalleryItem } from "@/config/types";
 import { Photo } from "./Photo";
+import { Diptych } from "./Diptych";
 import { Reveal } from "./Reveal";
 import { ChevronIcon } from "./icons";
 import { instagramLink } from "@/lib/whatsapp";
 
-/** Composição assimétrica no desktop — repete a cada 6 itens. */
+/** Composição assimétrica no desktop: antes/depois em destaque, fotos únicas deslocadas. Repete a cada 4 itens. */
 const desktopLayout = [
   "lg:col-span-7 lg:col-start-1",
-  "lg:col-span-4 lg:col-start-9 lg:mt-40",
-  "lg:col-span-4 lg:col-start-2 lg:-mt-10",
-  "lg:col-span-6 lg:col-start-7 lg:mt-24",
-  "lg:col-span-5 lg:col-start-1 lg:-mt-6",
-  "lg:col-span-4 lg:col-start-8 lg:mt-16",
+  "lg:col-span-4 lg:col-start-9 lg:mt-28",
+  "lg:col-span-7 lg:col-start-6",
+  "lg:col-span-4 lg:col-start-1 lg:mt-24",
 ];
 
 function Slide({ item, index }: { item: GalleryItem; index: number }) {
   const n = String(index + 1).padStart(2, "0");
-  const sizes = "(min-width: 1024px) 40vw, 82vw";
+  const sizes = "(min-width: 1024px) 34vw, 82vw";
 
   return (
     <figure className="group">
       {item.kind === "antes-depois" ? (
-        <div className="grid grid-cols-2 gap-1.5">
-          {[
-            { asset: item.before, label: "Antes", tone: "dark" as const },
-            { asset: item.after, label: "Depois", tone: "light" as const },
-          ].map((side) => (
-            <div key={side.label} className="relative aspect-[2/3] overflow-hidden lg:aspect-[3/4]">
-              <Photo asset={side.asset} sizes="(min-width: 1024px) 22vw, 42vw" tone={side.tone} hoverZoom />
-              <span className="eyebrow absolute left-2 top-2 bg-paper/85 px-1.5 py-0.5 !text-[0.6rem] text-ink">
-                {side.label}
-              </span>
-            </div>
-          ))}
-        </div>
+        <Diptych before={item.before} after={item.after} layout="auto" sizes="(min-width: 1024px) 28vw, 82vw" />
       ) : (
-        <div className={`relative overflow-hidden ${index % 3 === 1 ? "aspect-[3/4]" : "aspect-[4/5]"}`}>
+        <div className="relative aspect-[4/3] overflow-hidden lg:aspect-[5/4]">
           <Photo asset={item.image} sizes={sizes} hoverZoom />
         </div>
       )}
@@ -132,7 +119,7 @@ export function Gallery() {
 
       <ul
         ref={trackRef}
-        className="no-scrollbar mt-6 flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-px-5 px-5 sm:scroll-px-8 sm:px-8 lg:mx-auto lg:mt-20 lg:grid lg:max-w-[1440px] lg:snap-none lg:grid-cols-12 lg:gap-x-6 lg:gap-y-16 lg:overflow-visible lg:px-12"
+        className="no-scrollbar mt-6 flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-px-5 px-5 sm:scroll-px-8 sm:px-8 lg:mx-auto lg:mt-20 lg:grid lg:max-w-[1440px] lg:snap-none lg:grid-flow-dense lg:grid-cols-12 lg:gap-x-6 lg:gap-y-16 lg:overflow-visible lg:px-12"
         aria-label="Galeria de resultados"
       >
         {items.map((item, i) => (
