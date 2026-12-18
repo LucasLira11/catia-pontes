@@ -23,8 +23,8 @@ export function Services() {
           </Reveal>
           <Reveal delay={120} className="mt-6 lg:col-span-4 lg:col-start-9 lg:mt-0 lg:self-end">
             <p className="prose-body text-taupe">
-              Além das sobrancelhas, tenho formação em limpeza de pele e micropigmentação. Consulte a disponibilidade
-              pelo WhatsApp.
+              Além das sobrancelhas, faço limpeza de pele, micropigmentação e depilação facial. Consulte a
+              disponibilidade pelo WhatsApp.
             </p>
           </Reveal>
         </div>

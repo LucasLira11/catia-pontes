@@ -76,6 +76,14 @@ export function BrowsSection() {
             <Reveal delay={120}>
               <p className="prose-body mt-8 max-w-[44ch] text-sand/80">{brows.body}</p>
             </Reveal>
+            {brows.techniques.length > 0 && (
+              <Reveal delay={160}>
+                <dl className="mt-8 flex flex-wrap items-baseline gap-x-5 gap-y-2 border-t border-sand/15 pt-5">
+                  <dt className="eyebrow text-sand/60">Técnicas</dt>
+                  <dd className="display text-xl italic text-paper">{brows.techniques.join(" · ")}</dd>
+                </dl>
+              </Reveal>
+            )}
 
             {/* Recorte de detalhe */}
             <Reveal delay={200} className="mt-12">

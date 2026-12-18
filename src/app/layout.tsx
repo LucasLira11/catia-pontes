@@ -19,7 +19,7 @@ const hanken = Hanken_Grotesk({
 
 const title = `${site.brand.professionalName} — Design de sobrancelhas`;
 const description =
-  "Design de sobrancelhas feminino e masculino, personalizado a partir dos traços de cada rosto. Atendimento individual no espaço da profissional ou a domicílio. Também limpeza de pele e micropigmentação. Agende pelo WhatsApp.";
+  "Design de sobrancelhas feminino e masculino, personalizado a partir dos traços de cada rosto. Atendimento individual no espaço da profissional ou a domicílio. Com cera, linha ou pinça. Também limpeza de pele, micropigmentação e depilação facial. Agende pelo WhatsApp.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -33,6 +33,9 @@ export const metadata: Metadata = {
     "sobrancelhas",
     "limpeza de pele",
     "micropigmentação",
+    "depilação facial",
+    "depilação egípcia",
+    "design de sobrancelhas com linha",
     "atendimento a domicílio",
     site.brand.professionalName,
   ],

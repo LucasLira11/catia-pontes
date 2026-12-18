@@ -71,6 +71,8 @@ export const site: SiteConfig = {
       "Olá! Vi seu site e gostaria de saber mais sobre a limpeza de pele e a disponibilidade de horários.",
     micropigmentacao:
       "Olá! Vi seu site e gostaria de conversar sobre micropigmentação e saber a disponibilidade.",
+    depilacaoFacial:
+      "Olá! Vi seu site e gostaria de saber sobre depilação facial (cera ou linha) e a disponibilidade de horários.",
     domicilio:
       "Olá! Gostaria de saber se você atende a domicílio na minha região e quais são as condições.",
     geral: "Olá! Vi seu site e gostaria de agendar um horário.",
@@ -103,6 +105,8 @@ export const site: SiteConfig = {
     title: ["Sobrancelhas", "que pertencem", "ao *rosto*."],
     /** Público atendido — exibido junto ao título da seção. */
     audience: "Feminino e masculino",
+    /** Técnicas usadas no design de sobrancelhas. */
+    techniques: ["Cera", "Linha", "Pinça"],
     lead:
       "O design de sobrancelhas é a minha especialidade e o centro do meu trabalho. Não existe um formato ideal que sirva para todos os rostos: existe o desenho que conversa com o seu rosto, com a sua expressão e com o jeito como você se vê.",
     body:
@@ -133,7 +137,6 @@ export const site: SiteConfig = {
         alt: "Sobrancelha sendo penteada com escovinha durante o atendimento",
         placeholder: "Retrato vertical",
       },
-      // Trabalho real: marcação do desenho antes do design.
       // Imagem ILUSTRATIVA (gerada por IA): mostra a etapa de marcação, não é resultado.
       detail: {
         src: "/images/marcacao-desenho.jpg",
@@ -239,6 +242,15 @@ export const site: SiteConfig = {
         "Um procedimento que pede conversa antes de qualquer decisão. Cada caso é avaliado individualmente, e todas as dúvidas são esclarecidas antes do agendamento.",
       details: [],
       messageKey: "micropigmentacao",
+      image: null,
+    },
+    {
+      id: "depilacao-facial",
+      name: "Depilação facial",
+      description:
+        "Remoção dos pelos do rosto com cera ou com linha — a depilação egípcia. A técnica é escolhida junto com você, de acordo com a sua pele e a região.",
+      details: [{ label: "Técnicas", value: "Cera e linha (egípcia)" }],
+      messageKey: "depilacaoFacial",
       image: null,
     },
   ],

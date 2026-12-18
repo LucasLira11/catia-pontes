@@ -10,6 +10,7 @@ const options: { key: WhatsAppMessageKey; label: string; note: string; primary?:
   { key: "sobrancelhas", label: "Agendar design de sobrancelhas", note: "Especialidade", primary: true },
   { key: "limpezaDePele", label: "Consultar limpeza de pele", note: "Estética" },
   { key: "micropigmentacao", label: "Consultar micropigmentação", note: "Estética" },
+  { key: "depilacaoFacial", label: "Consultar depilação facial", note: "Estética" },
   { key: "domicilio", label: "Consultar atendimento a domicílio", note: "Na sua casa" },
 ];
 

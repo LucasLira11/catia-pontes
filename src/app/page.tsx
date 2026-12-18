@@ -22,7 +22,7 @@ export default function Home() {
     "@context": "https://schema.org",
     "@type": "BeautySalon",
     name: site.brand.brandName,
-    description: "Design de sobrancelhas, limpeza de pele e micropigmentação. Atendimento individual e a domicílio.",
+    description: "Design de sobrancelhas (cera, linha e pinça), limpeza de pele, micropigmentação e depilação facial. Atendimento individual e a domicílio.",
     url: siteUrl,
     founder: { "@type": "Person", name: site.brand.professionalName },
     ...(phone && { telephone: `+${phone}` }),

@@ -12,6 +12,7 @@ export type WhatsAppMessageKey =
   | "sobrancelhas"
   | "limpezaDePele"
   | "micropigmentacao"
+  | "depilacaoFacial"
   | "domicilio"
   | "geral";
 
@@ -75,6 +76,8 @@ export type SiteConfig = {
   brows: {
     title: string[];
     audience: string;
+    /** Técnicas usadas no design. */
+    techniques: string[];
     lead: string;
     body: string;
     considerations: { title: string; text: string }[];
