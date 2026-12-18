@@ -51,7 +51,12 @@ export default async function OpengraphImage() {
             {tagline}
           </div>
         </div>
-        <div style={{ display: "flex", height: 1, width: 160, background: "#c9b8a6" }} />
+        <svg width="220" height="66" viewBox="0 0 160 48">
+          <path
+            fill="#e8ded2"
+            d="M8 30 C 30 18, 70 8, 108 7 C 124 6.5, 139 11, 153 22.5 C 138 15, 124 13.6, 108 14.2 C 74 15.2, 36 25, 12 39 C 7.5 37.5, 5.8 33.2, 8 30 Z"
+          />
+        </svg>
       </div>
     ),
     {

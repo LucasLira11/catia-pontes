@@ -118,6 +118,17 @@
   }
 }
 
+/* Linhas da headline: sempre em bloco (com ou sem animação) */
+.line-mask {
+  display: block;
+  overflow: hidden;
+  padding-bottom: 0.08em;
+  margin-bottom: -0.08em;
+}
+.line-mask > span {
+  display: block;
+}
+
 /* ─────────────────────────────────────────────────────────────
    Movimento — só acontece com JS ativo e sem prefers-reduced-motion
    ───────────────────────────────────────────────────────────── */
@@ -151,24 +162,14 @@
     clip-path: inset(0 0 0 0);
   }
 
-  /* Linhas da headline sobem de dentro de uma máscara */
-  .line-mask {
-    display: block;
-    overflow: hidden;
-    padding-bottom: 0.08em;
-    margin-bottom: -0.08em;
-  }
   .line-mask > span {
-    display: block;
     animation: line-rise 1.3s var(--ease-editorial) both;
     animation-delay: var(--line-delay, 0ms);
   }
 
-  /* Traço da sobrancelha desenhado */
-  .brow-draw path {
-    stroke-dasharray: 1;
-    stroke-dashoffset: 1;
-    animation: brow-draw 2.4s var(--ease-editorial) forwards;
+  /* Símbolo revelado da esquerda para a direita, como um gesto */
+  .mark-draw {
+    animation: mark-draw 2s var(--ease-editorial) both;
     animation-delay: var(--draw-delay, 400ms);
   }
 
@@ -187,9 +188,12 @@
   }
 }
 
-@keyframes brow-draw {
+@keyframes mark-draw {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
   to {
-    stroke-dashoffset: 0;
+    clip-path: inset(0 0 0 0);
   }
 }
 

@@ -4,7 +4,7 @@ import { whatsappLink, instagramLink, instagramHandle } from "@/lib/whatsapp";
 import { Reveal } from "./Reveal";
 import { Missing } from "./Missing";
 import { ArrowIcon, InstagramIcon, WhatsAppIcon } from "./icons";
-import { BrowLine } from "./BrowLine";
+import { BrowMark } from "./BrowMark";
 
 const options: { key: WhatsAppMessageKey; label: string; note: string; primary?: boolean }[] = [
   { key: "sobrancelhas", label: "Agendar design de sobrancelhas", note: "Especialidade", primary: true },
@@ -33,7 +33,7 @@ export function Contact() {
               Vamos <br />
               <em className="pl-[10%]">marcar?</em>
             </h2>
-            <BrowLine className="mt-8 w-32 text-sand/40" />
+            <BrowMark variant="hairs" className="mt-8 w-40 text-sand/60" />
             <p className="prose-body mt-8 max-w-[38ch] text-sand/75">
               O agendamento é feito pelo WhatsApp. Escolha o assunto e a mensagem já chega pronta — é só enviar.
             </p>

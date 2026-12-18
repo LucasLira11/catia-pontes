@@ -1,7 +1,7 @@
 import Image from "next/image";
 import type { ImageAsset } from "@/config/types";
 import { site } from "@/config/site";
-import { BrowLine } from "./BrowLine";
+import { BrowMark } from "./BrowMark";
 
 type Props = {
   asset: ImageAsset;
@@ -49,7 +49,7 @@ export function Photo({ asset, sizes, priority, tone = "light", className = "", 
         tone === "dark" ? "text-sand" : "text-cocoa"
       } ${className}`}
     >
-      <BrowLine className="absolute left-1/2 top-1/2 w-[46%] max-w-[220px] -translate-x-1/2 -translate-y-1/2 opacity-25" />
+      <BrowMark className="absolute left-1/2 top-1/2 w-[38%] max-w-[180px] -translate-x-1/2 -translate-y-1/2 opacity-[0.13]" />
       {site.showPlaceholders && (
         <div className={`absolute inset-x-0 flex justify-end gap-3 p-3 sm:p-4 ${labelAt === "top" ? "top-0 text-right" : "bottom-0 justify-start"}`}>
           <span className="eyebrow max-w-[85%] !text-[0.625rem] !tracking-[0.18em] opacity-70">

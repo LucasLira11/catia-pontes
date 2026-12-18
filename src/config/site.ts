@@ -91,7 +91,7 @@ export const site: SiteConfig = {
     detailImage: {
       src: null,
       alt: "Detalhe do desenho de uma sobrancelha",
-      placeholder: "Detalhe — sobrancelha em macro",
+      placeholder: "Macro",
     },
   },
 
@@ -320,10 +320,4 @@ export const site: SiteConfig = {
     text: "",
   },
 
-  // ── DEPOIMENTOS ────────────────────────────────────────────────────────
-  /**
-   * Somente depoimentos reais, com autorização. Ex.:
-   * { quote: "…", author: "Nome", detail: "Design de sobrancelhas" }
-   */
-  testimonials: [],
 };

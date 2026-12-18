@@ -101,5 +101,4 @@ export type SiteConfig = {
   credentials: Credential[];
   nextStep: { year: string; text: string } | null;
   teaching: { enabled: boolean; title: string; text: string };
-  testimonials: { quote: string; author: string; detail?: string }[];
 };

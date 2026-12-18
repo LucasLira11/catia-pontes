@@ -5,7 +5,7 @@ import { Photo } from "./Photo";
 import { Reveal } from "./Reveal";
 import { Cta } from "./Cta";
 import { BeforeAfter } from "./BeforeAfter";
-import { BrowLine } from "./BrowLine";
+import { BrowMark } from "./BrowMark";
 
 const roman = ["i.", "ii.", "iii.", "iv.", "v.", "vi."];
 
@@ -85,7 +85,7 @@ export function BrowsSection() {
         {/* O que é considerado antes do desenho */}
         <div className="mt-24 lg:mt-36 lg:grid lg:grid-cols-12 lg:gap-x-6">
           <Reveal className="lg:col-span-4">
-            <BrowLine className="w-24 text-sand/50" />
+            <BrowMark variant="hairs" className="w-28 text-sand/70" />
             <h3 className="display mt-6 text-[2.25rem] leading-[1] lg:text-[2.75rem]">
               Antes do desenho, <em>o olhar.</em>
             </h3>

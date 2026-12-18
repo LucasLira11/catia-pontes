@@ -2,7 +2,7 @@ import { site } from "@/config/site";
 import { richText } from "@/lib/text";
 import { whatsappLink } from "@/lib/whatsapp";
 import { Photo } from "./Photo";
-import { BrowLine } from "./BrowLine";
+import { BrowMark } from "./BrowMark";
 import { Cta } from "./Cta";
 import { Reveal } from "./Reveal";
 
@@ -28,12 +28,13 @@ export function Hero() {
         {/* Headline — sobreposta à fotografia no desktop */}
         <h1
           id="hero-title"
-          className="display relative z-10 mt-6 text-[clamp(3.15rem,15.5vw,5.5rem)] text-ink lg:col-span-12 lg:col-start-1 lg:row-start-2 lg:mt-0 lg:self-center lg:text-[clamp(5.5rem,7.6vw,8.5rem)]"
+          className="display relative z-10 mt-6 text-[clamp(3.15rem,15.5vw,5.5rem)] text-ink lg:col-span-12 lg:col-start-1 lg:row-start-2 lg:mt-0 lg:self-center lg:text-[clamp(4.25rem,min(7.4vw,13.5svh),8.5rem)]"
         >
-          <BrowLine
+          <BrowMark
             draw
+            variant="hairs"
             delay={900}
-            className="mb-2 ml-[14%] w-[34%] max-w-[260px] text-cocoa lg:mb-4 lg:ml-[17%] lg:w-[22%]"
+            className="mb-3 ml-[14%] w-[44%] max-w-[300px] text-cocoa lg:mb-5 lg:ml-[17%] lg:w-[24%]"
           />
           {hero.headline.map((line, i) => (
             <span key={i} className={`line-mask ${indents[i] ?? ""}`}>
@@ -46,7 +47,7 @@ export function Hero() {
         <div className="relative mt-8 lg:col-span-6 lg:col-start-7 lg:row-span-3 lg:row-start-1 lg:mt-0 lg:h-full">
           {/* Legenda vertical — detalhe editorial */}
           <p
-            className="eyebrow absolute left-0 top-0 hidden origin-top-left translate-y-[13rem] -rotate-90 whitespace-nowrap text-taupe min-[400px]:block lg:hidden"
+            className="eyebrow absolute left-0 top-0 hidden rotate-180 whitespace-nowrap text-taupe [writing-mode:vertical-rl] min-[400px]:block lg:hidden"
             aria-hidden="true"
           >
             Atendimento individual — com hora marcada
@@ -62,15 +63,15 @@ export function Hero() {
           </div>
 
           {/* Recorte de detalhe sobreposto */}
-          <div className="absolute -bottom-10 left-0 w-[40%] border-[6px] border-paper lg:-left-[12%] lg:bottom-[5%] lg:w-[26%] lg:border-[10px]">
+          <div className="absolute -bottom-10 left-0 w-[40%] border-[6px] border-paper lg:-left-[8%] lg:bottom-[5%] lg:w-[24%] lg:border-[10px]">
             <div className="relative aspect-square">
-              <Photo asset={hero.detailImage} sizes="(min-width: 1024px) 18vw, 40vw" tone="dark" />
+              <Photo asset={hero.detailImage} sizes="(min-width: 1024px) 18vw, 40vw" tone="dark" labelAt="top" />
             </div>
           </div>
         </div>
 
         {/* Apresentação e chamadas */}
-        <div className="fade-in relative mt-20 pb-14 lg:col-span-5 lg:col-start-1 lg:row-start-3 lg:mt-0 lg:self-end lg:pb-14" style={{ ["--fade-delay" as string]: "700ms" }}>
+        <div className="fade-in relative mt-20 pb-14 lg:col-span-5 lg:col-start-1 lg:row-start-3 lg:mt-0 lg:self-end lg:pb-14 lg:pt-10" style={{ ["--fade-delay" as string]: "700ms" }}>
           <p className="prose-body max-w-[34ch] text-cocoa lg:max-w-[38ch]">{hero.intro}</p>
           <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-8">
             <Cta href={whatsappLink("sobrancelhas")} icon="whatsapp" className="w-full sm:w-auto">
