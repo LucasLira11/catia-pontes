@@ -14,8 +14,6 @@ Sugestões de arquivos (nomes livres):
 | Galeria (antes/depois, fotos) | `gallery[]`                              | 3:4 / 4:5          |
 | Limpeza de pele               | `services[0].image`                      | 4:5                |
 | Micropigmentação              | `services[1].image`                      | 4:5                |
-| Espaço de atendimento         | `experience.modes[0].image`              | 7:5 horizontal     |
-| Atendimento a domicílio       | `experience.modes[1].image`              | 4:5                |
 | Retrato da profissional       | `about.portrait`                         | 3:4                |
 | Certificados                  | `credentials[].certificate`              | 7:5                |
 
@@ -26,5 +24,6 @@ JPG de até ~2500px no maior lado é suficiente: o Next.js gera versões otimiza
 
 - `trabalhos/*.jpg`: **trabalhos reais**, recortados das colagens do Instagram sem a faixa da marca d'água (sem retoque).
 - `catia-pontes.jpg`: retrato real da profissional.
-- `hero-retrato.jpg` e `sobrancelha-macro.jpg`: **imagens ilustrativas geradas por IA**, usadas só como clima editorial (hero e abertura da seção de sobrancelhas), nunca como resultado. Substitua por fotos reais quando houver.
-- Ainda faltam: limpeza de pele, micropigmentação, espaço de atendimento, atendimento a domicílio e certificados.
+- `hero-retrato.jpg`, `detalhe-sobrancelha.jpg` e `processo-escovinha.jpg`: **imagens ilustrativas geradas por IA**, usadas só como clima editorial (hero e abertura da seção de sobrancelhas), nunca como resultado. Substitua por fotos reais quando houver.
+- A seção de atendimento (no meu espaço / na sua casa) é só tipográfica — não precisa de fotos.
+- Ainda faltam: limpeza de pele, micropigmentação e certificados.

@@ -46,7 +46,7 @@ export const site: SiteConfig = {
      * Ex.: "5521999999999". PREENCHER — sem número, os botões abrem o
      * WhatsApp para a visitante escolher o contato manualmente.
      */
-    whatsapp: "",
+    whatsapp: "5521973832721",
     /** Usuário do Instagram SEM @. Ex.: "catiapontes.design". PREENCHER. */
     instagram: "catiapontesdesignersobrancelha",
     /**
@@ -90,10 +90,10 @@ export const site: SiteConfig = {
       alt: "Retrato editorial em close, com foco no olhar e nas sobrancelhas",
       placeholder: "Retrato em close — olhar e sobrancelhas",
     },
-    // Trabalho real.
+    // Imagem ILUSTRATIVA (gerada por IA).
     detailImage: {
-      src: "/images/trabalhos/g-1.jpg",
-      alt: "Sobrancelha após o design, em detalhe",
+      src: "/images/detalhe-sobrancelha.jpg",
+      alt: "Sobrancelha em close, com os fios em evidência",
       placeholder: "Macro",
     },
   },
@@ -129,8 +129,8 @@ export const site: SiteConfig = {
     images: {
       // Imagem ILUSTRATIVA (gerada por IA) — a legenda não a apresenta como resultado.
       portrait: {
-        src: "/images/sobrancelha-macro.jpg",
-        alt: "Sobrancelha em close, com os fios em evidência",
+        src: "/images/processo-escovinha.jpg",
+        alt: "Sobrancelha sendo penteada com escovinha durante o atendimento",
         placeholder: "Retrato vertical",
       },
       // Trabalho real: marcação do desenho antes do design.
@@ -257,11 +257,6 @@ export const site: SiteConfig = {
         title: "No meu espaço",
         text:
           "Atendo em um espaço reservado na minha casa, preparado para receber você com tranquilidade e sem pressa. O endereço é enviado no momento do agendamento.",
-        image: {
-          src: null,
-          alt: "Espaço de atendimento",
-          placeholder: "Espaço de atendimento — ambiente real",
-        },
       },
       {
         id: "domicilio",
@@ -269,11 +264,6 @@ export const site: SiteConfig = {
         title: "Na sua casa",
         text:
           "Também levo o atendimento até você. A disponibilidade e as condições de deslocamento são combinadas previamente pelo WhatsApp, de acordo com a sua região.",
-        image: {
-          src: null,
-          alt: "Atendimento a domicílio",
-          placeholder: "Atendimento a domicílio — maleta/materiais",
-        },
       },
     ],
   },

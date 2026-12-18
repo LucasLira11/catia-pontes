@@ -90,7 +90,6 @@ export type SiteConfig = {
       label: string;
       title: string;
       text: string;
-      image: ImageAsset;
     }[];
   };
   about: {

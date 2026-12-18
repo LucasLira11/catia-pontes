@@ -21,7 +21,7 @@ npm run build
 
 Antes de publicar, preencha:
 
-- [ ] `contact.whatsapp` — DDI + DDD + número, só dígitos (ex.: `5521999999999`)
+- [x] `contact.whatsapp` — DDI + DDD + número, só dígitos
 - [x] `contact.instagram` — preenchido com o usuário que aparece nas fotos (confirmar)
 - [ ] `contact.location`, `contact.hours`, `contact.homeServiceAreas`, `contact.homeServiceNote` (opcionais)
 - [ ] `about.intro` e `about.journey` — apresentação e trajetória reais; revisar `about.philosophy`

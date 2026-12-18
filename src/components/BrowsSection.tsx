@@ -63,7 +63,7 @@ export function BrowsSection() {
             </Reveal>
             <p className="mt-3 flex justify-between px-5 text-xs text-sand/60 sm:px-8 lg:px-0">
               <span className="folio">Fig. 02</span>
-              <span>O desenho, fio a fio</span>
+              <span>Cada detalhe, com calma</span>
             </p>
           </div>
 
