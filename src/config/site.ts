@@ -59,7 +59,7 @@ export const site: SiteConfig = {
     homeServiceAreas: [],
     /** Observação sobre deslocamento (ex.: "Taxa conforme distância"). */
     homeServiceNote: null,
-    /** Horários de atendimento. Ex.: [{ days: "Terça a sábado", hours: "9h às 19h" }] */
+    /** Horários fixos (opcional). Vazio = "horário combinado pelo WhatsApp". Ex.: [{ days: "Terça a sábado", hours: "9h às 19h" }] */
     hours: [],
   },
 
@@ -224,9 +224,10 @@ export const site: SiteConfig = {
        */
       details: [],
       messageKey: "limpezaDePele",
+      // Imagem ILUSTRATIVA (gerada por IA).
       image: {
-        src: null,
-        alt: "Atendimento de limpeza de pele",
+        src: "/images/limpeza-de-pele.jpg",
+        alt: "Limpeza de pele: mãos aplicando produto no rosto de uma cliente relaxada",
         placeholder: "Limpeza de pele — atendimento",
       },
     },
@@ -237,11 +238,7 @@ export const site: SiteConfig = {
         "Um procedimento que pede conversa antes de qualquer decisão. Cada caso é avaliado individualmente, e todas as dúvidas são esclarecidas antes do agendamento.",
       details: [],
       messageKey: "micropigmentacao",
-      image: {
-        src: null,
-        alt: "Micropigmentação",
-        placeholder: "Micropigmentação — detalhe",
-      },
+      image: null,
     },
   ],
 
@@ -275,10 +272,6 @@ export const site: SiteConfig = {
       alt: "Retrato de Cátia Pontes",
       placeholder: "Retrato profissional",
     },
-    /** Apresentação pessoal, em primeira pessoa. Cada item é um parágrafo. PREENCHER. */
-    intro: [],
-    /** Trajetória profissional. Cada item é um parágrafo. PREENCHER. */
-    journey: [],
     /** Filosofia de atendimento — revise com as palavras da profissional. */
     philosophy:
       "Acredito em um trabalho feito com tempo e escuta. O melhor resultado é aquele em que você se reconhece no espelho.",
@@ -295,7 +288,6 @@ export const site: SiteConfig = {
       area: "Especialidade principal",
       institution: null,
       year: null,
-      certificate: { src: null, alt: "Certificado de especialização em design de sobrancelhas", placeholder: "Certificado" },
       highlight: true,
     },
     {
@@ -303,7 +295,6 @@ export const site: SiteConfig = {
       area: "Formação",
       institution: null,
       year: null,
-      certificate: { src: null, alt: "Certificado de design de sobrancelhas", placeholder: "Certificado" },
       highlight: false,
     },
     {
@@ -311,7 +302,6 @@ export const site: SiteConfig = {
       area: "Estética",
       institution: null,
       year: null,
-      certificate: { src: null, alt: "Certificado de limpeza de pele", placeholder: "Certificado" },
       highlight: false,
     },
     {
@@ -319,7 +309,6 @@ export const site: SiteConfig = {
       area: "Estética",
       institution: null,
       year: null,
-      certificate: { src: null, alt: "Certificado de micropigmentação", placeholder: "Certificado" },
       highlight: false,
     },
   ],

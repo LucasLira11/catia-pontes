@@ -36,7 +36,8 @@ export type Service = {
   description: string;
   details: { label: string; value: string }[];
   messageKey: WhatsAppMessageKey;
-  image: ImageAsset;
+  /** Fotografia do serviço, ou `null` para exibir só o texto. */
+  image: ImageAsset | null;
 };
 
 export type Credential = {
@@ -44,7 +45,6 @@ export type Credential = {
   area: string;
   institution: string | null;
   year: string | null;
-  certificate: ImageAsset;
   highlight: boolean;
 };
 
@@ -94,8 +94,6 @@ export type SiteConfig = {
   };
   about: {
     portrait: ImageAsset;
-    intro: string[];
-    journey: string[];
     philosophy: string;
   };
   credentials: Credential[];

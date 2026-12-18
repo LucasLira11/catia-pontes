@@ -23,9 +23,10 @@ Antes de publicar, preencha:
 
 - [x] `contact.whatsapp` — DDI + DDD + número, só dígitos
 - [x] `contact.instagram` — preenchido com o usuário que aparece nas fotos (confirmar)
-- [ ] `contact.location`, `contact.hours`, `contact.homeServiceAreas`, `contact.homeServiceNote` (opcionais)
-- [ ] `about.intro` e `about.journey` — apresentação e trajetória reais; revisar `about.philosophy`
-- [ ] `credentials[]` — instituição e ano de cada formação; imagens dos certificados
+- [ ] `contact.location`, `contact.homeServiceAreas`, `contact.homeServiceNote` (opcionais)
+- [x] `contact.hours` — sem horário fixo; o site mostra "Combinados pelo WhatsApp"
+- [ ] revisar `about.philosophy`
+- [ ] `credentials[]` — instituição e ano de cada formação
 - [ ] `services[].details` — duração, valores e orientações reais (se quiser exibir)
 - [ ] `testimonials[]` — somente depoimentos reais, com autorização
 - [ ] Fotografias — ver [`public/images/LEIA-ME.md`](public/images/LEIA-ME.md)

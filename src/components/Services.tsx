@@ -42,9 +42,11 @@ export function Services() {
                 <h3 className="display text-[2.25rem] leading-none lg:text-[2.75rem]">{service.name}</h3>
               </div>
 
-              <div className="group relative mt-6 aspect-[3/2] overflow-hidden lg:order-last lg:col-span-3 lg:col-start-10 lg:mt-0 lg:aspect-[4/5]">
-                <Photo asset={service.image} sizes="(min-width: 1024px) 22vw, 90vw" hoverZoom />
-              </div>
+              {service.image && (
+                <div className="group relative mt-6 aspect-[4/5] overflow-hidden sm:aspect-[3/2] lg:order-last lg:col-span-3 lg:col-start-10 lg:mt-0 lg:aspect-[4/5]">
+                  <Photo asset={service.image} sizes="(min-width: 1024px) 22vw, 90vw" hoverZoom />
+                </div>
+              )}
 
               <div className="mt-6 lg:col-span-4 lg:col-start-5 lg:mt-1">
                 <p className="prose-body text-cocoa">{service.description}</p>

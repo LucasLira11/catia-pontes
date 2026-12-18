@@ -1,12 +1,10 @@
 import { site } from "@/config/site";
-import { Photo } from "./Photo";
 import { Reveal } from "./Reveal";
 
 /** Formações realizadas pela profissional, apresentadas como um índice editorial. */
 export function Credentials() {
   const { credentials, nextStep, teaching } = site;
   const show = (v: string | null, label: string) => v ?? (site.showPlaceholders ? `${label} a informar` : null);
-  const hasCertificates = credentials.some((c) => c.certificate.src);
 
   return (
     <section id="formacao" aria-labelledby="credentials-title" className="bg-paper py-20 lg:py-32">
@@ -71,25 +69,6 @@ export function Credentials() {
             )}
           </ol>
         </div>
-
-        {/* Certificados — aparecem quando as imagens forem adicionadas */}
-        {(hasCertificates || site.showPlaceholders) && (
-          <div className="mt-16 lg:mt-24">
-            <p className="eyebrow text-taupe">Certificados</p>
-            <ul className="no-scrollbar -mx-5 mt-6 flex snap-x gap-4 overflow-x-auto px-5 sm:-mx-8 sm:px-8 lg:mx-0 lg:grid lg:grid-cols-4 lg:gap-6 lg:overflow-visible lg:px-0">
-              {credentials
-                .filter((c) => c.certificate.src || site.showPlaceholders)
-                .map((c) => (
-                  <li key={c.title} className="w-[62vw] max-w-[280px] shrink-0 snap-start lg:w-auto lg:max-w-none">
-                    <div className="relative aspect-[7/5] border border-ink/10">
-                      <Photo asset={c.certificate} sizes="(min-width: 1024px) 22vw, 62vw" />
-                    </div>
-                    <p className="mt-2 text-xs text-taupe">{c.title}</p>
-                  </li>
-                ))}
-            </ul>
-          </div>
-        )}
 
         {/* Capacitações ministradas — só aparece quando confirmado em site.teaching */}
         {teaching.enabled && (

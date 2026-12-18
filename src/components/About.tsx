@@ -1,7 +1,6 @@
 import { site } from "@/config/site";
 import { Photo } from "./Photo";
 import { Reveal } from "./Reveal";
-import { Missing } from "./Missing";
 
 /** Sobre a profissional — estrutura pronta para receber a biografia real. */
 export function About() {
@@ -40,34 +39,6 @@ export function About() {
               ))}
             </h2>
             <p className="eyebrow mt-5 text-cocoa">Especialista em design de sobrancelhas</p>
-          </Reveal>
-
-          <Reveal delay={100} className="mt-12 space-y-5">
-            {about.intro.length > 0 ? (
-              about.intro.map((p, i) => (
-                <p key={i} className={i === 0 ? "display text-[1.6rem] leading-[1.22] text-ink" : "prose-body text-cocoa"}>
-                  {p}
-                </p>
-              ))
-            ) : (
-              <Missing>Apresentação pessoal, em primeira pessoa — a preencher em site.about.intro</Missing>
-            )}
-          </Reveal>
-
-          {/* Trajetória */}
-          <Reveal delay={150} className="mt-14 border-t border-ink/15 pt-8">
-            <h3 className="eyebrow text-taupe">Trajetória</h3>
-            <div className="mt-5 space-y-5">
-              {about.journey.length > 0 ? (
-                about.journey.map((p, i) => (
-                  <p key={i} className="prose-body text-cocoa">
-                    {p}
-                  </p>
-                ))
-              ) : (
-                <Missing>Trajetória profissional — a preencher em site.about.journey</Missing>
-              )}
-            </div>
           </Reveal>
 
           {/* Formações (resumo) */}

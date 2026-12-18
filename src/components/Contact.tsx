@@ -96,10 +96,8 @@ export function Contact() {
                   </li>
                 ))}
               </ul>
-            ) : site.showPlaceholders ? (
-              <Missing className="mt-3 text-sand">Horários — a preencher</Missing>
             ) : (
-              <p className="mt-3 text-sand/85">Consulte a disponibilidade pelo WhatsApp.</p>
+              <p className="mt-3 leading-relaxed text-sand/85">Combinados pelo WhatsApp, conforme a disponibilidade.</p>
             )}
           </div>
 
