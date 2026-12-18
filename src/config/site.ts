@@ -134,9 +134,10 @@ export const site: SiteConfig = {
         placeholder: "Retrato vertical",
       },
       // Trabalho real: marcação do desenho antes do design.
+      // Imagem ILUSTRATIVA (gerada por IA): mostra a etapa de marcação, não é resultado.
       detail: {
-        src: "/images/trabalhos/a-antes.jpg",
-        alt: "Marcação do desenho da sobrancelha antes do design",
+        src: "/images/marcacao-desenho.jpg",
+        alt: "Sobrancelhas com as linhas de marcação do desenho, antes do design",
         placeholder: "Processo — marcação do desenho",
       },
     },

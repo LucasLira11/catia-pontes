@@ -22,7 +22,7 @@ JPG de até ~2500px no maior lado é suficiente: o Next.js gera versões otimiza
 
 - `trabalhos/*.jpg`: **trabalhos reais**, recortados das colagens do Instagram sem a faixa da marca d'água (sem retoque).
 - `catia-pontes.jpg`: retrato real da profissional.
-- `hero-retrato.jpg`, `detalhe-sobrancelha.jpg` e `processo-escovinha.jpg`: **imagens ilustrativas geradas por IA**, usadas só como clima editorial (hero e abertura da seção de sobrancelhas), nunca como resultado. Substitua por fotos reais quando houver.
+- `hero-retrato.jpg`, `detalhe-sobrancelha.jpg`, `processo-escovinha.jpg` e `marcacao-desenho.jpg`: **imagens ilustrativas geradas por IA**, usadas só como clima editorial (hero e abertura da seção de sobrancelhas), nunca como resultado. Substitua por fotos reais quando houver.
 - A seção de atendimento (no meu espaço / na sua casa) é só tipográfica — não precisa de fotos.
 - `limpeza-de-pele.jpg`: **imagem ilustrativa gerada por IA** (serviço de limpeza de pele).
 - Micropigmentação fica sem foto (`services[1].image: null`) — só texto. Para pôr uma foto depois, basta preencher o campo.
