@@ -105,11 +105,13 @@ export function Contact() {
           <div>
             <h3 className="eyebrow text-sand/50">Localização</h3>
             {contact.location ? (
-              <p className="mt-3 text-sand/85">{contact.location}</p>
+              <>
+                <p className="mt-3 text-sand/85">{contact.location}</p>
+                <p className="mt-2 text-sm text-sand/50">Endereço enviado no agendamento.</p>
+              </>
             ) : (
-              <Missing className="mt-3 text-sand">Cidade/região — a preencher</Missing>
+              <p className="mt-3 leading-relaxed text-sand/85">Endereço enviado no agendamento.</p>
             )}
-            <p className="mt-2 text-sm text-sand/50">Endereço enviado no agendamento.</p>
           </div>
 
           <div>

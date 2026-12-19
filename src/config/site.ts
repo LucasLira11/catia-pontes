@@ -22,7 +22,7 @@ export const site: SiteConfig = {
    * onde faltam informações. Antes de publicar, mude para `false`: campos
    * vazios passam a ser omitidos de forma elegante.
    */
-  showPlaceholders: true,
+  showPlaceholders: false,
 
   // ── IDENTIDADE ────────────────────────────────────────────────────────────
   brand: {

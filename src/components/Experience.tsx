@@ -3,7 +3,6 @@ import { richText } from "@/lib/text";
 import { whatsappLink } from "@/lib/whatsapp";
 import { Reveal } from "./Reveal";
 import { Cta } from "./Cta";
-import { Missing } from "./Missing";
 import { BrowMark } from "./BrowMark";
 
 /** Modalidades de atendimento: no espaço da profissional e a domicílio. Composição tipográfica, sem fotos. */
@@ -46,7 +45,7 @@ export function Experience() {
                     <span className="text-ink">{contact.location}</span>
                   </p>
                 ) : (
-                  <Missing>Região/bairro de atendimento — a preencher (opcional)</Missing>
+                  <p>Endereço informado no agendamento.</p>
                 )}
               </div>
               <Cta href={whatsappLink("sobrancelhas")} variant="text" className="relative mt-7 self-start text-ink">
@@ -73,8 +72,6 @@ export function Experience() {
                   <dd className="mt-1.5 text-paper">
                     {contact.homeServiceAreas.length > 0 ? (
                       contact.homeServiceAreas.join(" · ")
-                    ) : site.showPlaceholders ? (
-                      <Missing>Regiões atendidas — a preencher</Missing>
                     ) : (
                       "Consulte pelo WhatsApp"
                     )}

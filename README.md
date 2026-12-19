@@ -31,7 +31,7 @@ Antes de publicar, preencha:
 - [ ] `testimonials[]` — somente depoimentos reais, com autorização
 - [ ] Fotografias — ver [`public/images/LEIA-ME.md`](public/images/LEIA-ME.md)
 - [ ] `brand.logo` — se houver logotipo em imagem (senão, usa o logotipo tipográfico)
-- [ ] Por fim: `showPlaceholders: false` — campos vazios passam a ser omitidos com elegância
+- [x] Por fim: `showPlaceholders: false` — campos vazios passam a ser omitidos com elegância
 
 Mensagens pré-configuradas do WhatsApp (sobrancelhas, limpeza de pele, micropigmentação, domicílio)
 ficam em `whatsappMessages`. Sem número configurado, os botões abrem o WhatsApp com o texto pronto para escolher o contato.
